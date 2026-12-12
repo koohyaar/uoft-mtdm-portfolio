@@ -1,0 +1,7 @@
+MUSIC_QUESTIONNAIRE_DRAFT.md
+PORTFOLIO_PROGRAM_NOTES.md
+video-rig/
+*.wav
+*.mov
+*.bak
+.DS_Store

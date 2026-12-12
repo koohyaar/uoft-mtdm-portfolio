@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Notes &amp; Portfolio Manifest — Koohyar Habibi (U of T MTDM)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="print-doc">
+    <div class="print-toolbar no-print">
+      <a class="btn btn-ghost" href="index.html">&larr; Back to Portfolio</a>
+      <button class="btn" type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <header class="print-section">
+      <p class="forensic-tag">University of Toronto Faculty of Music · BMus Music Technology &amp; Digital Media (OUAC: TZ)</p>
+      <h1>Portfolio Manifest &amp; Technical Program Notes</h1>
+      <p>
+        <strong>Applicant:</strong> Koohyar Habibi (Koohyaar) &nbsp;·&nbsp;
+        <strong>Location:</strong> Toronto, ON &nbsp;·&nbsp;
+        <strong>Submission:</strong> 4 Works across 4 MTDM Categories &nbsp;·&nbsp;
+        <strong>Portfolio:</strong> <a class="ext-link" href="https://koohyaar.github.io/uoft-mtdm-portfolio/" target="_blank" rel="noopener noreferrer">koohyaar.github.io/uoft-mtdm-portfolio</a>
+      </p>
+    </header>
+
+    <section class="print-section">
+      <div class="work-meta">
+        <span>Work 01 · 2026</span>
+        <span>Categories: Developed Music Software · Live / Recorded Performance</span>
+      </div>
+      <h2>Barbat Generative Companion Suite &amp; Live Electroacoustic Study</h2>
+      <p class="role-line">
+        Role: Instrument Designer · DSP &amp; Max for Live Programmer · Composer · Acoustic Barbat Performer
+      </p>
+      <p>
+        A five-device custom Max for Live suite (<code>Max 9</code>, <code>gen~</code>, <code>FluCoMa</code>, <code>v8</code>)
+        enabling an acoustic, fretless Barbat to drive live electronic counterpoint, chaotic physical modeling, corpus
+        textures, and sub-harmonic resonance hands-free without equal-temperament quantization.
+      </p>
+      <ul>
+        <li><strong>Barbat_Pitch_Tracker.amxd:</strong> FluCoMa <code>fluid.pitch~</code> (55–440 Hz), <code>MONO | DUO</code>, selectable <code>PB ±2 | MPE ±48</code> (<code>±1.65 st</code> legato segmentation), tunable <code>ONSET</code> + <code>PLUCK</code> LED, global telemetry (<code>kb_onset</code>, <code>kb_env</code>, <code>kb_gate</code>, <code>kb_fmidi</code>, <code>kb_conf</code>), 2 <code>MAP</code> lanes (19 Node.js unit tests).</li>
+        <li><strong>Barbat_Memory_Engine.amxd + KB_ChanFilter.amxd:</strong> Factor Oracle generative memory with <code>COUNTER [55..79]</code>, <code>IMITATE</code>, <code>SUSPEND</code>, and <code>SILENT</code> modes; 120-bin S-curve cents snapping; adaptive Root tracking (<code>C2–G3</code>, <code>60–1200 ms</code>, <code>conf &gt; 0.72</code>, <code>AUTO | LOCK</code>); internal <code>kb_scale</code> / <code>kb_root</code> broadcast; 3 selectable <code>MAP</code> lanes (20 + 1 Node.js unit tests).</li>
+        <li><strong>Koohyaar_Vein.amxd:</strong> Lorenz chaos (<code>gen_chaos</code>), bandpassed <code>pink~</code> noise exciter, and dry Barbat transient symbiosis feeding a 6-mode scale-locked resonator (<code>gen_res</code>) and FDN space with <code>Stretch = 50%</code> pure harmonic center (7 Node.js unit tests).</li>
+        <li><strong>Koohyaar_Dust.amxd:</strong> 72-slice stereo corpus atlas (<code>Endogen_Corpora_01</code>) + self-exciting Hawkes clock + procedural <code>gen~</code> clicks, creaks, and <code>kb_scale</code>-tuned pings, dynamically carved via <code>1450-&gt;320 Hz</code> HPF, <code>3.2 kHz</code> pick-guard dip, and inverse <code>kb_env</code> ducking (8 Node.js unit tests).</li>
+        <li><strong>Koohyaar_SubFloor.amxd:</strong> Native Max 9 <code>gen~</code> sub-harmonic drone (<code>PURE | KÖNER | INFRA</code>), Hadamard FDN + allpass diffusion, <code>110 Hz</code> mono-sub tightener, split-band <code>kb_env</code> ducking, and <code>AUTO | HOLD | MAN</code> Root following (7 Node.js unit tests).</li>
+      </ul>
+    </section>
+
+    <section class="print-section">
+      <div class="work-meta">
+        <span>Work 02 · 2025</span>
+        <span>Categories: Original Compositions · Engineered &amp; Produced Audio Recordings</span>
+        <span>18:29 · 24-bit / 48 kHz</span>
+      </div>
+      <h2>Truth As a Process (XZR · SC-005)</h2>
+      <p class="role-line">
+        Role: Composer · Sound Designer · Producer · Mixing &amp; Mastering Engineer
+      </p>
+      <p>
+        Four-track EP (including <em>Home From Here</em>, 03:51) combining musique concrète field recordings with
+        experimental club synthesis. Executed solo from initial recording and spectral editing through spatial mixing and
+        final 24-bit/48 kHz digital mastering.
+        <br><strong>Stream:</strong> <a class="ext-link" href="https://xzrsound.bandcamp.com/album/truth-as-a-process" target="_blank" rel="noopener noreferrer">xzrsound.bandcamp.com/album/truth-as-a-process</a>
+      </p>
+    </section>
+
+    <section class="print-section">
+      <div class="work-meta">
+        <span>Work 03 · 2024</span>
+        <span>Categories: Music for Media / Audiovisual · Engineered &amp; Produced Recordings</span>
+        <span>07:45 · 5.1 Surround</span>
+      </div>
+      <h2>Iranian Rooftops: Grounds for Resistance (SC-003)</h2>
+      <p class="role-line">
+        Role: Co-Creator (with Kasra Goodarznezhad) · Composer · 5.1 Spatial Audio Engineer
+      </p>
+      <p>
+        Audiovisual electroacoustic and spoken-word work mixed natively in <strong>5.1 surround</strong> (24-bit/48 kHz)
+        and issued digitally plus in a numbered physical edition of 9 clear acrylic enclosures containing the 5.1 video on
+        micro-SD with Arduino-Nano-compatible microcontroller hardware. All proceeds aided families of political prisoners in Iran.
+        <br><strong>Stream:</strong> <a class="ext-link" href="https://kasragoodarznezhadkoohyarhabibi.bandcamp.com/album/iranian-rooftops-grounds-for-resistance" target="_blank" rel="noopener noreferrer">kasragoodarznezhadkoohyarhabibi.bandcamp.com/album/iranian-rooftops-grounds-for-resistance</a>
+      </p>
+    </section>
+
+    <section class="print-section">
+      <div class="work-meta">
+        <span>Work 04 · 2026</span>
+        <span>Categories: Engineered &amp; Produced Audio Recordings · Original Composition</span>
+        <span>-11.3 LUFS · -0.50 dBFS</span>
+      </div>
+      <h2>Untitled Club Study (koohyaar-club-music-nov2026)</h2>
+      <p class="role-line">
+        Role: Composer · Producer · Mixing &amp; Mastering Engineer
+      </p>
+      <p>
+        Solo production and mastering study built around sub-bass phase stability, transient definition, and high-SPL
+        system translation, calibrated to <code>-11.3 LUFS</code> integrated loudness and <code>-0.50 dBFS</code> true peak.
+        <br><strong>Audio:</strong> Embedded master audio stream in portfolio (<code>assets/club-study-nov2026-master.mp3</code>).
+      </p>
+    </section>
+  </div>
+</body>
+</html>

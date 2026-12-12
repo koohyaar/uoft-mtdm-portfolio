@@ -1,0 +1,432 @@
+/* Stark Monochrome Editorial Portfolio — U of T MTDM 2027 */
+:root {
+  --bg: #0a0a0a;
+  --surface: #111111;
+  --surface-alt: #161616;
+  --ink: #f2f2f2;
+  --muted: #a3a3a3;
+  --dim: #737373;
+  --border: #262626;
+  --border-strong: #404040;
+  --accent: #ffffff;
+  --mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+  background-color: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 5rem;
+}
+
+/* Header & Navigation */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2rem;
+  margin-bottom: 3rem;
+}
+
+.forensic-tag {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+
+h1 {
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: var(--muted);
+  max-width: 68ch;
+  margin: 0 0 1.5rem;
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 2px;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.btn {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background-color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 0.55rem 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: var(--ink);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+}
+
+.btn-ghost:hover {
+  border-color: var(--ink);
+}
+
+/* Section Headers */
+.section-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--dim);
+  margin: 0 0 1rem;
+}
+
+/* Work Cards */
+.work-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  margin-bottom: 2.25rem;
+}
+
+.work-card.featured {
+  border-color: var(--border-strong);
+}
+
+.work-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.work-card h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+}
+
+.role-line {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--ink);
+  margin: 0 0 1.25rem;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--surface-alt);
+  border-left: 2px solid var(--ink);
+}
+
+.work-card p {
+  margin: 0 0 1rem;
+  color: #d4d4d4;
+}
+
+/* Media & Placeholders */
+.media-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+@media (min-width: 720px) {
+  .media-grid.two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.media-box {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  padding: 1.15rem;
+}
+
+.media-box-title {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 0 0 0.75rem;
+}
+
+audio {
+  width: 100%;
+  height: 40px;
+  filter: invert(0.92) contrast(1.05);
+}
+
+.bc-embed {
+  border: 0;
+  width: 100%;
+  display: block;
+}
+
+.embed-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.cue-note {
+  margin: 0;
+  color: var(--muted);
+}
+
+.ext-link {
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 1px;
+}
+
+.ext-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.placeholder-frame {
+  border: 1px dashed var(--border-strong);
+  background-color: #0d0d0d;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.placeholder-frame strong {
+  display: block;
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+}
+
+/* SVG Signal Flow Container */
+.diagram-wrap {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.diagram-wrap svg {
+  width: 100%;
+  min-width: 720px;
+  height: auto;
+  display: block;
+}
+
+/* Device Specs List */
+.device-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 720px) {
+  .device-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.device-item {
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+  padding: 1rem 1.15rem;
+}
+
+.device-item h3 {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  margin: 0 0 0.4rem;
+  color: var(--accent);
+}
+
+.device-item p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin: 0;
+  color: var(--muted);
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.86em;
+  color: var(--ink);
+  background-color: #1c1c1c;
+  padding: 0.12em 0.35em;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding-top: 1.75rem;
+  margin-top: 3rem;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--dim);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* Printable Program Notes Page */
+.print-doc {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+.print-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+.print-section {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.print-section:last-of-type {
+  border-bottom: none;
+}
+
+.print-section h2 {
+  font-size: 1.3rem;
+  margin: 0 0 0.4rem;
+  color: var(--accent);
+}
+
+.print-section ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+  color: #d4d4d4;
+}
+
+.print-section li {
+  margin-bottom: 0.45rem;
+}
+
+@media print {
+  html,
+  body {
+    background-color: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10.5pt;
+    line-height: 1.45;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-doc {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .print-section {
+    border-bottom: 1px solid #cccccc;
+    page-break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  .role-line,
+  code {
+    color: #000000 !important;
+  }
+
+  .role-line {
+    background-color: #f4f4f4 !important;
+    border-left-color: #000000 !important;
+  }
+
+  code {
+    background-color: #efefef !important;
+  }
+}
